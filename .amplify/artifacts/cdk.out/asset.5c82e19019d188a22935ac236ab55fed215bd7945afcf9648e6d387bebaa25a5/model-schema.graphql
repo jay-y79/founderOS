@@ -1,0 +1,3 @@
+type Query {
+  analyzeStartup(idea: String!): String @function(name: "FnAnalyzeStartup") @auth(rules: [{allow: public, provider: iam}])
+}

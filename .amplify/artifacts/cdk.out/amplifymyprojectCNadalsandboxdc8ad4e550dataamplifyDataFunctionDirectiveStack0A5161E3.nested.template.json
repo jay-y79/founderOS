@@ -1,0 +1,530 @@
+{
+ "Description": "An auto-generated nested stack for the @function directive.",
+ "AWSTemplateFormatVersion": "2010-09-09",
+ "Conditions": {
+  "HasEnvironmentParameter": {
+   "Fn::Not": [
+    {
+     "Fn::Equals": [
+      "NONE",
+      "NONE"
+     ]
+    }
+   ]
+  },
+  "CDKMetadataAvailable": {
+   "Fn::Or": [
+    {
+     "Fn::Or": [
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "af-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-east-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-northeast-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-northeast-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-northeast-3"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-south-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-3"
+       ]
+      }
+     ]
+    },
+    {
+     "Fn::Or": [
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ap-southeast-4"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ca-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "ca-west-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "cn-north-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "cn-northwest-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-central-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-north-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-south-2"
+       ]
+      }
+     ]
+    },
+    {
+     "Fn::Or": [
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-west-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-west-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "eu-west-3"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "il-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "me-central-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "me-south-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "sa-east-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "us-east-1"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "us-east-2"
+       ]
+      },
+      {
+       "Fn::Equals": [
+        {
+         "Ref": "AWS::Region"
+        },
+        "us-west-1"
+       ]
+      }
+     ]
+    },
+    {
+     "Fn::Equals": [
+      {
+       "Ref": "AWS::Region"
+      },
+      "us-west-2"
+     ]
+    }
+   ]
+  }
+ },
+ "Resources": {
+  "FnAnalyzeStartupLambdaDataSourceServiceRole323A568D": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "appsync.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "Tags": [
+     {
+      "Key": "amplify:deployment-type",
+      "Value": "sandbox"
+     },
+     {
+      "Key": "amplify:friendly-name",
+      "Value": "amplifyData"
+     },
+     {
+      "Key": "created-by",
+      "Value": "amplify"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/FnAnalyzeStartupLambdaDataSource/ServiceRole/Resource"
+   }
+  },
+  "FnAnalyzeStartupLambdaDataSourceServiceRoleDefaultPolicy8316C5E3": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": "lambda:InvokeFunction",
+       "Effect": "Allow",
+       "Resource": [
+        {
+         "Ref": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550functionNestedStackfunctionNestedStackResource25209500OutputsamplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DEArn"
+        },
+        {
+         "Fn::Join": [
+          "",
+          [
+           {
+            "Ref": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550functionNestedStackfunctionNestedStackResource25209500OutputsamplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DEArn"
+           },
+           ":*"
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "FnAnalyzeStartupLambdaDataSourceServiceRoleDefaultPolicy8316C5E3",
+    "Roles": [
+     {
+      "Ref": "FnAnalyzeStartupLambdaDataSourceServiceRole323A568D"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/FnAnalyzeStartupLambdaDataSource/ServiceRole/DefaultPolicy/Resource"
+   }
+  },
+  "FnAnalyzeStartupLambdaDataSource": {
+   "Type": "AWS::AppSync::DataSource",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPI4228FC36ApiId"
+    },
+    "LambdaConfig": {
+     "LambdaFunctionArn": {
+      "Ref": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550functionNestedStackfunctionNestedStackResource25209500OutputsamplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DEArn"
+     }
+    },
+    "Name": "FnAnalyzeStartupLambdaDataSource",
+    "ServiceRoleArn": {
+     "Fn::GetAtt": [
+      "FnAnalyzeStartupLambdaDataSourceServiceRole323A568D",
+      "Arn"
+     ]
+    },
+    "Type": "AWS_LAMBDA"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/FnAnalyzeStartupLambdaDataSource/Resource"
+   }
+  },
+  "InvokeFnAnalyzeStartupLambdaDataSourceInvokeFnAnalyzeStartupLambdaDataSourceAppSyncFunctionEC37E589": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPI4228FC36ApiId"
+    },
+    "DataSourceName": {
+     "Fn::GetAtt": [
+      "FnAnalyzeStartupLambdaDataSource",
+      "Name"
+     ]
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "InvokeFnAnalyzeStartupLambdaDataSource",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/48289cf1dc5559fd01495874f658de1b7e1c3c153a426aa13a54b82b66720201.vtl"
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/a20e304512b1fde77dc16ed9d5e0ed03817afcab629ce87ef11c99877b7b1e30.vtl"
+    }
+   },
+   "DependsOn": [
+    "FnAnalyzeStartupLambdaDataSource"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/InvokeFnAnalyzeStartupLambdaDataSource/InvokeFnAnalyzeStartupLambdaDataSource.AppSyncFunction"
+   }
+  },
+  "QueryanalyzeStartupResolver": {
+   "Type": "AWS::AppSync::Resolver",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPI4228FC36ApiId"
+    },
+    "FieldName": "analyzeStartup",
+    "Kind": "PIPELINE",
+    "PipelineConfig": {
+     "Functions": [
+      {
+       "Fn::GetAtt": [
+        "QueryAnalyzeStartupAuthFNQueryAnalyzeStartupAuthFNAppSyncFunction823CFEBA",
+        "FunctionId"
+       ]
+      },
+      {
+       "Fn::GetAtt": [
+        "InvokeFnAnalyzeStartupLambdaDataSourceInvokeFnAnalyzeStartupLambdaDataSourceAppSyncFunctionEC37E589",
+        "FunctionId"
+       ]
+      }
+     ]
+    },
+    "RequestMappingTemplate": {
+     "Fn::Join": [
+      "",
+      [
+       "## [Start] Stash resolver specific context.. **\n$util.qr($ctx.stash.put(\"typeName\", \"Query\"))\n$util.qr($ctx.stash.put(\"fieldName\", \"analyzeStartup\"))\n$util.qr($ctx.stash.put(\"authRole\", \"arn:aws:sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthauthenticatedUserRoleEB7BBEC6Ref"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"unauthRole\", \"arn:aws:sts::",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":assumed-role/",
+       {
+        "Ref": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthunauthenticatedUserRole273A60B1Ref"
+       },
+       "/CognitoIdentityCredentials\"))\n$util.qr($ctx.stash.put(\"identityPoolId\", \"",
+       {
+        "Ref": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthIdentityPool92B4ACC1Ref"
+       },
+       "\"))\n$util.qr($ctx.stash.put(\"adminRoles\", []))\n{}\n## [End] Stash resolver specific context.. **"
+      ]
+     ]
+    },
+    "ResponseMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/387d5992f5fc03d05de27289457dcc374a84c42a889acb504aff1031047dde00.vtl"
+    },
+    "TypeName": "Query"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/queryAnalyzeStartupResolver"
+   }
+  },
+  "QueryAnalyzeStartupAuthFNQueryAnalyzeStartupAuthFNAppSyncFunction823CFEBA": {
+   "Type": "AWS::AppSync::FunctionConfiguration",
+   "Properties": {
+    "ApiId": {
+     "Ref": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPI4228FC36ApiId"
+    },
+    "DataSourceName": {
+     "Ref": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPINONEDS5CC7B7C8Name"
+    },
+    "FunctionVersion": "2018-05-29",
+    "Name": "QueryAnalyzeStartupAuthFN",
+    "RequestMappingTemplateS3Location": {
+     "Fn::Sub": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/830fd5a473c43e78ac02d7ec373d9543ca16c5b96b72acdde27ccd8277dec3f2.vtl"
+    },
+    "ResponseMappingTemplate": "$util.toJson({})"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/QueryAnalyzeStartupAuthFN/QueryAnalyzeStartupAuthFN.AppSyncFunction"
+   }
+  },
+  "CDKMetadata": {
+   "Type": "AWS::CDK::Metadata",
+   "Properties": {
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/1WPwQ6CQAxEv8X7UhX8AcV4MsbAB5i6W0gFuobuagzh383iydPrTKaTTA75roDNCt+aWddlPd9hupAGcnVA25mykdKL48BeDL71NuHzqR+xMJ1xuDs8YsDax9FSyv6rUxSbHksvDbdxxKWlbKQi9f2LxtkwDjBVvl/yC6++Z/tJ8nfNRosbqlJQ2CcYLeAQbUfhgEqzWcw6YMvSzka8I3jo+pXvYJumPZQ5G6MEHgiqH78jtUrA9wAAAA=="
+   },
+   "Metadata": {
+    "aws:cdk:path": "amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/CDKMetadata/Default"
+   },
+   "Condition": "CDKMetadataAvailable"
+  }
+ },
+ "Parameters": {
+  "referencetoamplifymyprojectCNadalsandboxdc8ad4e550functionNestedStackfunctionNestedStackResource25209500OutputsamplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DEArn": {
+   "Type": "String"
+  },
+  "referencetoamplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPI4228FC36ApiId": {
+   "Type": "String"
+  },
+  "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthauthenticatedUserRoleEB7BBEC6Ref": {
+   "Type": "String"
+  },
+  "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthunauthenticatedUserRole273A60B1Ref": {
+   "Type": "String"
+  },
+  "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthIdentityPool92B4ACC1Ref": {
+   "Type": "String"
+  },
+  "referencetoamplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPINONEDS5CC7B7C8Name": {
+   "Type": "String"
+  }
+ }
+}

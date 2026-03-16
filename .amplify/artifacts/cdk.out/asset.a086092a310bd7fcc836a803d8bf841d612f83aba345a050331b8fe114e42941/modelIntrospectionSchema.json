@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "models": {},
+    "enums": {},
+    "nonModels": {},
+    "queries": {
+        "analyzeStartup": {
+            "name": "analyzeStartup",
+            "isArray": false,
+            "type": "String",
+            "isRequired": false,
+            "arguments": {
+                "idea": {
+                    "name": "idea",
+                    "isArray": false,
+                    "type": "String",
+                    "isRequired": true
+                }
+            }
+        }
+    }
+}

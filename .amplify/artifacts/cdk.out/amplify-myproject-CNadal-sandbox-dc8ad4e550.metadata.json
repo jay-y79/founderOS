@@ -1,0 +1,745 @@
+{
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550": [
+    {
+      "type": "aws:cdk:stack-tags",
+      "data": [
+        {
+          "key": "amplify:deployment-type",
+          "value": "sandbox"
+        },
+        {
+          "key": "created-by",
+          "value": "amplify"
+        }
+      ]
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/deploymentType": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "deploymentType"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/region": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "region"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/userPoolId": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "userPoolId"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/webClientId": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "webClientId"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/identityPoolId": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "identityPoolId"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/authRegion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "authRegion"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/allowUnauthenticatedIdentities": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "allowUnauthenticatedIdentities"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/signupAttributes": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "signupAttributes"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/usernameAttributes": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "usernameAttributes"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/verificationMechanisms": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "verificationMechanisms"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/passwordPolicyMinLength": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "passwordPolicyMinLength"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/passwordPolicyRequirements": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "passwordPolicyRequirements"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/mfaConfiguration": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "mfaConfiguration"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/mfaTypes": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "mfaTypes"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/passwordlessOptions": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "passwordlessOptions"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/socialProviders": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "socialProviders"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/oauthCognitoDomain": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "oauthCognitoDomain"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/oauthScope": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "oauthScope"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/oauthRedirectSignIn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "oauthRedirectSignIn"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/oauthRedirectSignOut": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "oauthRedirectSignOut"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/oauthResponseType": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "oauthResponseType"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/oauthClientId": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "oauthClientId"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/groups": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "groups"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/definedFunctions": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "definedFunctions"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/awsAppsyncApiId": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncApiId"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/awsAppsyncApiEndpoint": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncApiEndpoint"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/awsAppsyncAuthenticationType": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncAuthenticationType"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/awsAppsyncRegion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncRegion"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/amplifyApiModelSchemaS3Uri": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyApiModelSchemaS3Uri"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/awsAppsyncApiKey": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncApiKey"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/awsAppsyncAdditionalAuthenticationTypes": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "awsAppsyncAdditionalAuthenticationTypes"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthUserPool691E7147Ref": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthUserPool691E7147Ref"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthUserPoolAppClient3A8821FDRef": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthUserPoolAppClient3A8821FDRef"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthIdentityPool92B4ACC1Ref": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthIdentityPool92B4ACC1Ref"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthauthenticatedUserRoleEB7BBEC6Ref": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthauthenticatedUserRoleEB7BBEC6Ref"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthunauthenticatedUserRole273A60B1Ref": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthunauthenticatedUserRole273A60B1Ref"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth.NestedStack/auth.NestedStackResource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "auth179371D7"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/Custom::S3AutoDeleteObjectsCustomResourceProvider": [
+    {
+      "type": "aws:cdk:is-custom-resource-handler-customResourceProvider",
+      "data": true
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB": [
+    {
+      "type": "aws:cdk:is-custom-resource-handler-singleton",
+      "data": true
+    },
+    {
+      "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+      "data": 2
+    },
+    {
+      "type": "aws:cdk:is-custom-resource-handler-singleton",
+      "data": true
+    },
+    {
+      "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+      "data": 2
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/reference-to-amplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134Outputs.amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthUserPool691E7147Ref": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthUserPool691E7147Ref"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/reference-to-amplifymyprojectCNadalsandboxdc8ad4e550functionNestedStackfunctionNestedStackResource25209500Outputs.amplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DEArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550functionNestedStackfunctionNestedStackResource25209500OutputsamplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DEArn"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/reference-to-amplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134Outputs.amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthauthenticatedUserRoleEB7BBEC6Ref": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthauthenticatedUserRoleEB7BBEC6Ref"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/reference-to-amplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134Outputs.amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthunauthenticatedUserRole273A60B1Ref": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthunauthenticatedUserRole273A60B1Ref"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/reference-to-amplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134Outputs.amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthIdentityPool92B4ACC1Ref": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthIdentityPool92B4ACC1Ref"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPI4228FC36ApiId": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPI4228FC36ApiId"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPI4228FC36GraphQLUrl": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPI4228FC36GraphQLUrl"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentCustomResource1536MiBACECFFEADestinationBucketArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentCustomResource1536MiBACECFFEADestinationBucketArn"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPIDefaultApiKey74370CF7ApiKey": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPIDefaultApiKey74370CF7ApiKey"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data.NestedStack/data.NestedStackResource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "data7552DF31"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/function/amplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DEArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DEArn"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/function/amplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DERef": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DERef"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/function.NestedStack/function.NestedStackResource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "function1351588B"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/amplifyAuth/IdentityPool": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyAuthIdentityPool3FDE84CC"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/amplifyAuth/IdentityPoolRoleAttachment": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyAuthIdentityPoolRoleAttachment045F17C8"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/Custom::S3AutoDeleteObjectsCustomResourceProvider/Role": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiBC5D8AB21"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/modelIntrospectionSchemaBucket/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "modelIntrospectionSchemaBucketF566B665"
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketAutoDeleteObjects"
+      }
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/AMPLIFY_DATA_GRAPHQL_ENDPOINTParameter/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AMPLIFYDATAGRAPHQLENDPOINTParameter1C2CBB16"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/AMPLIFY_DATA_MODEL_INTROSPECTION_SCHEMA_BUCKET_NAMEParameter/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AMPLIFYDATAMODELINTROSPECTIONSCHEMABUCKETNAMEParameter47BF4F44"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/AMPLIFY_DATA_MODEL_INTROSPECTION_SCHEMA_KEYParameter/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AMPLIFYDATAMODELINTROSPECTIONSCHEMAKEYParameterB6AEAE8A"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/AMPLIFY_DATA_DEFAULT_NAMEParameter/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AMPLIFYDATADEFAULTNAMEParameterE7C23CC4"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/function/founder-engine-lambda/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "founderenginelambda129F0CCC"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/function/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/function/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/amplifyAuth/UserPool/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyAuthUserPool4BA7F805"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/amplifyAuth/UserPoolAppClient/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyAuthUserPoolAppClient2626C6F8"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/amplifyAuth/authenticatedUserRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyAuthauthenticatedUserRoleD8DA3689"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/auth/amplifyAuth/unauthenticatedUserRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyAuthunauthenticatedUserRole2B524D9E"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/GraphQLAPI/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataGraphQLAPI42A6FA33"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/GraphQLAPI/TransformerSchema": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataGraphQLAPITransformerSchemaFF50A789"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/GraphQLAPI/DefaultApiKey": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataGraphQLAPIDefaultApiKey1C8ED374"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/GraphQLAPI/NONE_DS": [
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "NONE_DS"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/HasEnvironmentParameter": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "HasEnvironmentParameter"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/FnAnalyzeStartupLambdaDataSource": [
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "FnAnalyzeStartupLambdaDataSource"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/queryAnalyzeStartupResolver": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "QueryanalyzeStartupResolver"
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "Query.analyzeStartup"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/reference-to-amplifymyprojectCNadalsandboxdc8ad4e550functionNestedStackfunctionNestedStackResource25209500Outputs.amplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DEArn": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550functionNestedStackfunctionNestedStackResource25209500OutputsamplifymyprojectCNadalsandboxdc8ad4e550functionfounderenginelambdaCDDFA5DEArn"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/reference-to-amplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPI4228FC36ApiId": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPI4228FC36ApiId"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/reference-to-amplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134Outputs.amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthauthenticatedUserRoleEB7BBEC6Ref": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthauthenticatedUserRoleEB7BBEC6Ref"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/reference-to-amplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134Outputs.amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthunauthenticatedUserRole273A60B1Ref": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthunauthenticatedUserRole273A60B1Ref"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/reference-to-amplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134Outputs.amplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthIdentityPool92B4ACC1Ref": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550authNestedStackauthNestedStackResourceA74DA134OutputsamplifymyprojectCNadalsandboxdc8ad4e550authamplifyAuthIdentityPool92B4ACC1Ref"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/reference-to-amplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPINONEDS5CC7B7C8Name": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "referencetoamplifymyprojectCNadalsandboxdc8ad4e550dataamplifyDataGraphQLAPINONEDS5CC7B7C8Name"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack.NestedStack/FunctionDirectiveStack.NestedStackResource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataFunctionDirectiveStackNestedStackFunctionDirectiveStackNestedStackResource1246A302"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiBServiceRoleA41FC8C2"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/modelIntrospectionSchemaBucket/Policy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "modelIntrospectionSchemaBucketPolicy4DAB0D15"
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketPolicyStatements"
+      }
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/modelIntrospectionSchemaBucket/AutoDeleteObjectsCustomResource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "modelIntrospectionSchemaBucketAutoDeleteObjectsCustomResourceFE57309F"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/modelIntrospectionSchemaBucketDeployment/AwsCliLayer/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "modelIntrospectionSchemaBucketDeploymentAwsCliLayer13C432F7"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/modelIntrospectionSchemaBucketDeployment/CustomResource-1536MiB/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "modelIntrospectionSchemaBucketDeploymentCustomResource1536MiB104B97EC"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/function/founder-engine-lambda/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "founderenginelambdaServiceRole3CB85133"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/GraphQLAPI/NONE_DS/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataGraphQLAPINONEDS684BF699"
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "NONE_DS"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/FnAnalyzeStartupLambdaDataSource/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "FnAnalyzeStartupLambdaDataSource"
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "FnAnalyzeStartupLambdaDataSource"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/InvokeFnAnalyzeStartupLambdaDataSource/InvokeFnAnalyzeStartupLambdaDataSource.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "InvokeFnAnalyzeStartupLambdaDataSourceInvokeFnAnalyzeStartupLambdaDataSourceAppSyncFunctionEC37E589"
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "InvokeFnAnalyzeStartupLambdaDataSource"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/QueryAnalyzeStartupAuthFN/QueryAnalyzeStartupAuthFN.AppSyncFunction": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "QueryAnalyzeStartupAuthFNQueryAnalyzeStartupAuthFNAppSyncFunction823CFEBA"
+    },
+    {
+      "type": "graphqltransformer:resourceName",
+      "data": "QueryAnalyzeStartupAuthFN"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsBucket/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsBucket9CCB4ACA"
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketAutoDeleteObjects"
+      }
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiB/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C1536MiBServiceRoleDefaultPolicyFF1C635B"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/function/founder-engine-lambda/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "founderenginelambdaServiceRoleDefaultPolicy10E28568"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/FnAnalyzeStartupLambdaDataSource/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "FnAnalyzeStartupLambdaDataSourceServiceRole323A568D"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsBucket/Policy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsBucketPolicyF1C1C548"
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketPolicyStatements"
+      }
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsBucket/AutoDeleteObjectsCustomResource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsBucketAutoDeleteObjectsCustomResource437F26F5"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsDeployment/AwsCliLayer/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentAwsCliLayerE322F905"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/AmplifyCodegenAssets/AmplifyCodegenAssetsDeployment/CustomResource-1536MiB/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "amplifyDataAmplifyCodegenAssetsAmplifyCodegenAssetsDeploymentCustomResource1536MiB21775929"
+    }
+  ],
+  "/amplify-myproject-CNadal-sandbox-dc8ad4e550/data/amplifyData/FunctionDirectiveStack/FnAnalyzeStartupLambdaDataSource/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "FnAnalyzeStartupLambdaDataSourceServiceRoleDefaultPolicy8316C5E3"
+    }
+  ]
+}
